@@ -12,7 +12,7 @@ Keep hardware settings in `include/Config.h`. Confirm external pins before assig
 
 ## Foundation
 
-1. **Nano baseline** — Build the existing blink program for Optiboot. Verify the LED changes every 500 ms over ten cycles. The previous shield map shares D13 with the buzzer, so account for sound during this test. Build passed at 14 B static RAM and 824 B flash. Board test pending.
+1. **Nano baseline** — Build the existing blink program for Optiboot. Verify the LED changes every 500 ms over ten cycles. The previous shield map shares D13 with the buzzer, so account for sound during this test. Build passed at 14 B static RAM and 824 B flash. User confirmed the LED toggles at the configured 500 ms interval and the buzzer sounds in sync. Cycle count was not reported.
 2. **Serial diagnostics** — Set the application baud rate independently of the bootloader. Add a startup message, uptime and a bounded command parser. Check malformed input, repeated commands and uninterrupted blinking.
 3. **Hardware audit** — Document the actual shield, robot-relative left/right, servo labels, sensor, buzzer and power paths. Verify the 1S pack, protection, charging arrangement, converter capacity, common ground and USB isolation against the actual components. Record the unloaded supply voltage and define acceptable loaded limits before motor tests.
 
